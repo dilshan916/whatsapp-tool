@@ -1,50 +1,119 @@
-# Welcome to your Expo app 👋
+# 💬 WhatsApp Toolkit — Ultimate Mobile Productivity Suite for WhatsApp
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+<div align="center">
 
-## Get started
+[![Expo SDK](https://img.shields.io/badge/Expo-SDK%2052%2B-000020?style=for-the-badge&logo=expo&logoColor=white)](https://expo.dev/)
+[![React Native](https://img.shields.io/badge/React%20Native-0.76%2B-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://reactnative.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20iOS-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://expo.dev/)
+[![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
-1. Install dependencies
+### **All-in-One Utility Companion for Enhanced WhatsApp & Business Communication**
+*Direct chat without saving contacts, deleted messages viewer, media storage cleaner, message scheduler, text repeater, and aesthetic font designer.*
 
-   ```bash
-   npm install
-   ```
+</div>
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 🌟 Overview
 
-In the output, you'll find options to open the app in a
+**WhatsApp Toolkit (whatsapp-tool)** is a full-featured mobile productivity application built with **React Native**, **Expo SDK**, and **TypeScript**.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Designed to eliminate everyday messaging frictions, this toolkit consolidates six essential WhatsApp enhancement utilities into a single, intuitive interface with tactile haptic feedback and clean bottom-tab navigation.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+## ✨ 6-in-1 Utility Suite
 
-When you're ready, run:
+### ⚡ 1. Direct Chat (No Contact Saving)
+* Instantly launch an official WhatsApp or WhatsApp Business chat without polluting your phone's address book with temporary contacts.
+* Automatic international country code detection, dial prefix parsing, and pre-filled message support.
 
-```bash
-npm run reset-project
+### 🔔 2. Deleted Messages Viewer
+* Monitor and review incoming message notification logs to catch retracted or deleted messages before they vanish.
+
+### 🧹 3. WhatsApp Media Cleaner
+* Scan and categorize device WhatsApp media storage (images, voice notes, video clips, and document caches).
+* Identify duplicate files and clean gigabytes of redundant media with a single tap.
+
+### ⏰ 4. Message Scheduler
+* Plan, compose, and organize time-sensitive messages, birthday greetings, and business follow-ups in advance with timely reminder triggers.
+
+### 🔁 5. Rapid Text Repeater
+* Multiply any word, phrase, or emoji sequence up to 10,000 times with customizable line breaks and instant one-tap clipboard copy.
+
+### ✨ 6. Stylish & Aesthetic Font Generator
+* Convert plain text into dozens of eye-catching Unicode font styles (cursive, gothic, bold serif, bubble text, upside down) for WhatsApp bios, statuses, and chats.
+
+---
+
+## 🏗️ Project Structure
+
+```
+whatsapp-tool/
+├── app/
+│   ├── (tabs)/
+│   │   ├── index.tsx              # Dashboard / Hub overview
+│   │   ├── direct-chat.tsx        # Direct messaging launcher
+│   │   ├── deleted-messages.tsx   # Notification log recovery
+│   │   ├── whatsapp-cleaner.tsx   # Cache & media cleanup tool
+│   │   ├── message-scheduler.tsx  # Timed reminder scheduler
+│   │   ├── repeater.tsx           # Multi-line text multiplier
+│   │   └── stylish-text.tsx       # Unicode stylized font converter
+│   ├── _layout.tsx                # App root layout & theme providers
+│   └── modal.tsx                  # Utility dialogs & settings
+├── components/                    # Reusable UI cards, buttons & headers
+├── constants/                     # Theme colors & country codes
+└── hooks/                         # Haptics, clipboard, & storage hooks
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## 🚀 Getting Started
 
-To learn more about developing your project with Expo, look at the following resources:
+### 1. Prerequisites
+* **Node.js**: `18.x` or higher installed.
+* **Smartphone**: Android or iOS device with the **Expo Go** app installed.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+### 2. Installation
 
-## Join the community
+```bash
+# Clone the repository
+git clone https://github.com/dilshan916/whatsapp-tool.git
+cd whatsapp-tool
 
-Join our community of developers creating universal apps.
+# Install dependencies
+npm install
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### 3. Running in Development
+
+```bash
+# Start the Expo development server
+npx expo start
+```
+
+* **Android**: Open the **Expo Go** app and scan the QR code displayed in the terminal.
+* **iOS**: Scan the QR code using your device camera.
+
+---
+
+## 📦 Building Standalone Mobile App (Android APK)
+
+```bash
+# Install EAS CLI
+npm install -g eas-cli
+
+# Login and build preview APK
+eas login
+eas build -p android --profile preview
+```
+
+---
+
+## 📄 License & Credits
+
+This project is licensed under the **MIT License**.
+
+### Developed & Maintained by
+* **Dilshan Chandrarathne** ([@dilshan916](https://github.com/dilshan916))
